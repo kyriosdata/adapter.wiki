@@ -1,0 +1,2 @@
+## HealthDB Record
+Um registro do HealthDB é o instrumento empregado para armazenar uma instância de uma classe do Modelo de Referência (MR) do openEHR. Cada instância de um objeto do MR é armazenado por um registro correspondente do HealthDB. Dado que as instâncias podem fazer referências a outras, ou seja, um objeto pode conter um outro objeto, um registro também pode incluir outros registros, à semelhança da organização dos objetos. Abaixo seguem detalhes de como os registros do HealthDB estão organizados.
