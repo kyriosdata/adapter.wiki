@@ -1,0 +1,3 @@
+A sequência de campos que define um registro também define o tipo do registro. O formato de um registro é a simples concatenação dos tipos dos campos do registro. Por exemplo, um registro definido por um INT e um VECTOR (vetor de bytes), então a sequência de tipos correspondente é ``<3, 9>``. Observe que a ordem é relevante, ou seja, o tipo ``<3, 9>`` é diferente do tipo ``<9, 3>``. Em tempo, o 3 é o valor para o tipo INT e 9 para um vetor de bytes, conforme os [tipos](https://github.com/kyriosdata/adapter/wiki/Tipos-de-campo) de campos.
+
+Há um tipo de registro (sequência de tipos) definido para cada uma das classes do Modelo de Referência do openEHR. É responsabilidade da classe _RecordManager_ manter esses tipos de registros.
