@@ -5,3 +5,7 @@ A classe _FieldManager_ define os tipos e encapsula operações sobre um vetor d
 
 O [tipo de registro](https://github.com/kyriosdata/adapter/wiki/Tipos-de-registros) é responsabilidade da classe _RecordManager_. De fato, essa classe define os formatos de registros correspondentes às classes do Modelo de Referência do openEHR. Ou seja, todos os tipos de registros possíveis, além de incluir operações para a criação e recuperação das informações de um registro. 
 
+> Esclarecimentos
+> * Tipos de campos são "primitivos". 
+> * Uma sequência de tipos de campos define um tipo de registro. 
+
